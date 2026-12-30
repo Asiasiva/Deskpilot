@@ -81,3 +81,5 @@ Never commit your config.json or Gemini API key to a public repository. DeskPilo
 
 👤 Author
 Created by Thangaraj Sivakumar (Siva) — @asiasiva
+
+https://buymeacoffee.com/asiasiva
