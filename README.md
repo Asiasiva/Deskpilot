@@ -81,26 +81,3 @@ Never commit your config.json or Gemini API key to a public repository. DeskPilo
 
 👤 Author
 Created by Thangaraj Sivakumar (Siva) — @asiasiva
-
-
----
-
-### 2. `requirements.txt`
-
-```text
-PyQt6
-google-genai
-numpy
-sounddevice
-mss
-pyautogui
-pyperclip
-uiautomation
-Pillow
-playwright
-SpeechRecognition
-pyaudio
-keyboard
-pyttsx3
-vosk
-pyinstaller
