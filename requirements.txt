@@ -1,1 +1,16 @@
-
+PyQt6
+google-genai
+numpy
+sounddevice
+mss
+pyautogui
+pyperclip
+uiautomation
+Pillow
+playwright
+SpeechRecognition
+pyaudio
+keyboard
+pyttsx3
+vosk
+pyinstaller
