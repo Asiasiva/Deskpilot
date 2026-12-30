@@ -1,5 +1,3 @@
-1. README.md
-Markdown
 # DeskPilot 🚀
 
 **DeskPilot** is a lightweight, Windows-focused AI desktop agent built with Python (PyQt6) and the Gemini API. It combines screen vision, UI automation, background PowerShell execution, headless web browsing, **Tamil & English voice control**, and an **offline wake word (Vosk)** into a single easy-to-install Windows application.
