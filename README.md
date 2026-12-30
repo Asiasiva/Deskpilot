@@ -1,3 +1,5 @@
+1. README.md
+Markdown
 # DeskPilot 🚀
 
 **DeskPilot** is a lightweight, Windows-focused AI desktop agent built with Python (PyQt6) and the Gemini API. It combines screen vision, UI automation, background PowerShell execution, headless web browsing, **Tamil & English voice control**, and an **offline wake word (Vosk)** into a single easy-to-install Windows application.
@@ -41,9 +43,9 @@ Download the latest Windows installer from the **Releases** section:
 
 ## ⚙️ Configuration (`config.json`)
 
-Right-click the **DeskPilot** System Tray icon → **`config.json திற`** to customize settings:
+Right-click the **DeskPilot** System Tray icon → **`config.json தி`** to customize settings:
 
-```json
+``json
 {
   "api_key": "YOUR_GEMINI_API_KEY",
   "model_name": "gemini-3.5-flash-lite",
@@ -59,3 +61,48 @@ Right-click the **DeskPilot** System Tray icon → **`config.json திற`** t
   "start_minimized": false,
   "high_res_keywords": ["photoshop", "indesign", "illustrator", "corel", "premiere", "blender", "figma", "autocad", "excel"]
 }
+
+
+🛠️ Run From Source (For Developers)
+DOS
+git clone [https://github.com/asiasiva/DeskPilot.git](https://github.com/asiasiva/DeskPilot.git)
+cd DeskPilot
+python -m pip install -r requirements.txt
+playwright install chromium
+For offline wake word support, download vosk-model-small-en-us-0.15, extract it, rename the folder to model, and place it in the project root directory. Then run:
+
+DOS
+python deskpilot.py
+📦 Build Windows .exe
+DOS
+python -m PyInstaller --onefile --noconsole --collect-all playwright --collect-all vosk --hidden-import numpy --hidden-import speech_recognition --hidden-import pyaudio --hidden-import keyboard --hidden-import pyttsx3 --exclude-module torch --exclude-module torchvision --exclude-module torchaudio --exclude-module tensorflow --exclude-module tensorboard --exclude-module scipy --exclude-module matplotlib --exclude-module pandas --name "DeskPilot" deskpilot.py
+To create the single installer, compile deskpilot_setup.iss using Inno Setup Compiler.
+
+🔒 Security Note
+Never commit your config.json or Gemini API key to a public repository. DeskPilot stores user credentials locally inside %APPDATA%\DeskPilot\config.json.
+
+👤 Author
+Created by Thangaraj Sivakumar (Siva) — @asiasiva
+
+
+---
+
+### 2. `requirements.txt`
+
+```text
+PyQt6
+google-genai
+numpy
+sounddevice
+mss
+pyautogui
+pyperclip
+uiautomation
+Pillow
+playwright
+SpeechRecognition
+pyaudio
+keyboard
+pyttsx3
+vosk
+pyinstaller
